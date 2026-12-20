@@ -1,142 +1,134 @@
-# AI-Study-Buddy
-AI-powered learning assistant using Google Gemini
-# AI Study Buddy 🎓
 
-### AI-Powered Learning Assistant Using Google Gemini
+# AI Study Buddy – Intelligent AI Learning Assistant
 
-AI Study Buddy is an AI-powered educational assistant designed to help students understand topics, summarize study materials, and practice their knowledge through automatically generated quizzes.
+An AI-powered learning assistant designed to help students understand difficult concepts, summarize study materials, and evaluate their knowledge through automatically generated quizzes.
 
-Built using **Python, Google Gemini API, and Gradio**, this project provides a simple and interactive learning experience.
+Built using Python, Google Gemini API, and Gradio.
 
----
+## About the Project
 
-## 🚀 Features
+Students often spend significant time understanding complex topics, preparing notes, and creating practice questions.
 
-AI Study Buddy provides three main functionalities:
+AI Study Buddy brings these learning activities together in one application using Generative AI.
 
-### 1. Explain a Topic
-- Explains difficult concepts in simple language.
-- Provides student-friendly explanations.
-- Adapts explanations according to the selected learning level.
+The application provides three major learning features:
 
-### 2. Summarize Notes
-- Summarizes lengthy study materials.
-- Highlights important concepts and key terms.
-- Makes revision easier and faster.
+1. **Topic Explanation:** Explains complex concepts in a simple and student-friendly manner.
+2. **Notes Summarization:** Converts lengthy study materials into concise and meaningful summaries.
+3. **Quiz Generation:** Generates practice questions from study content to help students evaluate their understanding.
 
-### 3. Generate Quiz
-- Automatically generates five quiz questions.
-- Provides multiple-choice options.
-- Includes answers to help students practice.
+## Key Features
 
----
+### 1. AI Topic Explainer
+- Explains difficult academic concepts.
+- Provides easy-to-understand explanations.
+- Supports interactive learning.
 
-## 🛠️ Technologies Used
+### 2. Intelligent Notes Summarizer
+- Summarizes lengthy study notes.
+- Extracts important information.
+- Helps students revise efficiently.
 
-| Technology | Purpose |
+### 3. AI Quiz Generator
+- Generates questions from study material.
+- Supports self-assessment and revision.
+- Encourages active learning.
+
+## Technology Stack
+
+| Component | Technology |
 |---|---|
-| Python | Application development |
-| Google Gemini API | AI-powered text generation |
-| Google Gen AI SDK | Connecting Python with Gemini |
-| Gradio | Interactive web interface |
-| Google Colab | Development and testing |
-| GitHub | Version control and project hosting |
+| Programming Language | Python |
+| AI Model/API | Google Gemini API |
+| User Interface | Gradio |
+| Development Environment | Google Colab |
+| Notebook | Jupyter Notebook |
+| Version Control | Git & GitHub |
 
----
-
-## 🏗️ Project Architecture
-
-The application follows a simple workflow:
-
-1. User enters a topic or study notes.
-2. User selects a task and learning level.
-3. Python processes the input and creates a suitable prompt.
-4. Google Gemini generates the response.
-5. Gradio displays the generated result.
-
-**Workflow:**
-
-`User Input → Gradio Interface → Python Processing → Gemini API → AI Response`
-
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 AI-Study-Buddy/
 │
+├── AI_Study_Buddy_Final.ipynb
 ├── app.py
 ├── requirements.txt
-├── README.md
 ├── AI_TOOLS_LOG.md
-│
-└── screenshots/
-    └── application.png
+├── application.png
+├── .gitignore
+├── .env.example
+└── README.md
 ```
+
+## How It Works
+
+1. The user selects a learning feature.
+2. The user provides a topic or study material.
+3. The application processes the input.
+4. The Google Gemini API generates an appropriate response.
+5. The application displays the result through its user interface.
+
+## Getting Started
+
+### Requirements
+
+- A Google account
+- Google Colab
+- A Google Gemini API key
+- Internet connection
+
+### Run Using Google Colab
+
+1. Open the project repository on GitHub.
+2. Open `AI_Study_Buddy_Final.ipynb`.
+3. Click **Open in Colab** (or download the notebook and upload it to Colab).
+4. Configure your Gemini API key in Colab Secrets using the name:
+
+   `GEMINI_API_KEY`
+
+5. Enable notebook access to the secret.
+6. Run the notebook cells in sequence.
+7. Launch the application and explore its three features.
+
+### API Key Security
+
+The Gemini API key must never be committed to GitHub.
+
+For Google Colab, use Colab Secrets to store the API key securely.
+
+The `.env.example` file is provided as a configuration reference.
+
+## Application Screenshot
+
+![AI Study Buddy Application](application.png)
+
+## Future Enhancements
+
+- PDF document upload and processing.
+- Personalized learning recommendations.
+- Difficulty-based quiz generation.
+- Progress tracking and performance analysis.
+- Flashcard generation.
+
+## Learning Outcomes
+
+Through this project, the following concepts were explored:
+
+- Python application development.
+- Generative AI integration.
+- Prompt engineering.
+- API integration.
+- Interactive application development.
+- GitHub version control and project documentation.
+
+## Author
+
+**Aishik Ghorai**
+
+B.Sc. Computer Science
+
+GitHub: [@me-aishik](https://github.com/me-aishik)
 
 ---
 
-## ⚙️ Installation and Setup
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/me-aishik/AI-Study-Buddy.git
-```
-
-Move into the project directory:
-
-```bash
-cd AI-Study-Buddy
-```
-
-### Step 2: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 3: Get a Gemini API Key
-
-1. Visit [Google AI Studio](https://aistudio.google.com/apikey).
-2. Create a Gemini API key.
-3. Keep the API key secure.
-
-### Step 4: Configure the API Key
-
-Set your API key as an environment variable.
-
-**Windows PowerShell:**
-
-```powershell
-$env:GEMINI_API_KEY="YOUR_API_KEY"
-```
-
-**Linux / macOS:**
-
-```bash
-export GEMINI_API_KEY="YOUR_API_KEY"
-```
-
-Never publish your API key in your source code or GitHub repository.
-
-### Step 5: Run the Application
-
-```bash
-python app.py
-```
-
-**Note:** The current development version was built and tested in Google Colab using Colab Secrets. For local execution, the API-key retrieval code in `app.py` must support environment variables without requiring the Google Colab package.
-
----
-
-## 💻 Application Interface
-
-The application provides:
-
-- A text input area for entering topics or notes.
-- A dropdown menu for selecting the task.
-- A dropdown menu for selecting the student level.
-- An AI-generated response displayed using Markdown.
-
-### Supported Tasks
+*AI Study Buddy – Making learning smarter, simpler, and more interactive.*
