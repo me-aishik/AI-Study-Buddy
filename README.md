@@ -125,7 +125,7 @@ Through this project, the following concepts were explored:
 
 **Aishik Ghorai**
 
-B.Sc. Computer Science
+B.E. Computer Science
 
 GitHub: [@me-aishik](https://github.com/me-aishik)
 
